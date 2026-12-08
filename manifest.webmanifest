@@ -1,0 +1,38 @@
+{
+  "name": "【測試版】經管團隊｜中壢業務中心",
+  "short_name": "經管測試版",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "description": "中壢業務中心經管團隊工作 App：教育訓練抽籤與排課、活動企劃與請款、三強三傑簡報與獎狀、粉專規劃、公積金與營運基金。",
+  "lang": "zh-Hant-TW",
+  "dir": "ltr",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF6EC",
+  "theme_color": "#0B1A40",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
